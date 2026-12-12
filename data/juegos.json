@@ -1,117 +1,57 @@
 [
   {
-    "titulo": "Aether Archive",
-    "genero": "Accion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1985
-  },
-  {
-    "titulo": "Aether Blades",
-    "genero": "Aventura",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1986
-  },
-  {
-    "titulo": "Aether Citadel",
-    "genero": "RPG",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1987
-  },
-  {
-    "titulo": "Aether Crown",
-    "genero": "Estrategia",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1988
-  },
-  {
-    "titulo": "Aether Frontier",
+    "titulo": "Solar Frontier",
     "genero": "Simulacion",
     "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1989
+    "ano_lanzamiento": 2007
   },
   {
-    "titulo": "Aether Garden",
+    "titulo": "Frozen Archive",
     "genero": "Deportes",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1990
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1994
   },
   {
-    "titulo": "Aether Harbor",
-    "genero": "Puzzle",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1991
-  },
-  {
-    "titulo": "Aether Kingdom",
-    "genero": "Terror",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1992
-  },
-  {
-    "titulo": "Aether Labyrinth",
-    "genero": "Plataformas",
+    "titulo": "Solar World",
+    "genero": "Simulacion",
     "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1993
+    "ano_lanzamiento": 2017
   },
   {
-    "titulo": "Aether Legacy",
+    "titulo": "Lost Legacy",
     "genero": "Carreras",
     "plataforma": "Nintendo Switch",
     "ano_lanzamiento": 1994
   },
   {
-    "titulo": "Aether Odyssey",
-    "genero": "Accion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1995
-  },
-  {
-    "titulo": "Aether Rift",
-    "genero": "Aventura",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1996
-  },
-  {
-    "titulo": "Aether Signal",
-    "genero": "RPG",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1997
-  },
-  {
-    "titulo": "Aether Voyage",
+    "titulo": "Frozen Labyrinth",
     "genero": "Estrategia",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1998
-  },
-  {
-    "titulo": "Aether World",
-    "genero": "Simulacion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1999
-  },
-  {
-    "titulo": "Ashen Archive",
-    "genero": "Deportes",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2000
-  },
-  {
-    "titulo": "Ashen Blades",
-    "genero": "Puzzle",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2001
-  },
-  {
-    "titulo": "Ashen Citadel",
-    "genero": "Terror",
     "plataforma": "PC / Xbox Series X|S",
     "ano_lanzamiento": 2002
   },
   {
-    "titulo": "Ashen Crown",
-    "genero": "Plataformas",
+    "titulo": "Hidden Frontier",
+    "genero": "Carreras",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1986
+  },
+  {
+    "titulo": "Azure Legacy",
+    "genero": "Simulacion",
     "plataforma": "PC",
-    "ano_lanzamiento": 2003
+    "ano_lanzamiento": 1997
+  },
+  {
+    "titulo": "Iron Signal",
+    "genero": "RPG",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2009
+  },
+  {
+    "titulo": "Lost World",
+    "genero": "Simulacion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1999
   },
   {
     "titulo": "Ashen Frontier",
@@ -120,16 +60,82 @@
     "ano_lanzamiento": 2004
   },
   {
+    "titulo": "Golden Kingdom",
+    "genero": "Terror",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2016
+  },
+  {
+    "titulo": "Midnight Crown",
+    "genero": "Plataformas",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2003
+  },
+  {
+    "titulo": "Hidden Legacy",
+    "genero": "Simulacion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1991
+  },
+  {
     "titulo": "Ashen Garden",
     "genero": "Accion",
     "plataforma": "Xbox Series X|S",
     "ano_lanzamiento": 2005
   },
   {
-    "titulo": "Ashen Harbor",
-    "genero": "Aventura",
+    "titulo": "Golden Crown",
+    "genero": "Estrategia",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2012
+  },
+  {
+    "titulo": "Eternal Archive",
+    "genero": "Deportes",
     "plataforma": "Nintendo Switch",
     "ano_lanzamiento": 2006
+  },
+  {
+    "titulo": "Silent Harbor",
+    "genero": "Aventura",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1994
+  },
+  {
+    "titulo": "Broken World",
+    "genero": "Simulacion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2017
+  },
+  {
+    "titulo": "Azure Odyssey",
+    "genero": "Deportes",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1998
+  },
+  {
+    "titulo": "Aether Rift",
+    "genero": "Aventura",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1996
+  },
+  {
+    "titulo": "Golden World",
+    "genero": "Simulacion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2023
+  },
+  {
+    "titulo": "Last Garden",
+    "genero": "Accion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2017
+  },
+  {
+    "titulo": "Broken Blades",
+    "genero": "Aventura",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2004
   },
   {
     "titulo": "Ashen Kingdom",
@@ -138,44 +144,8 @@
     "ano_lanzamiento": 2007
   },
   {
-    "titulo": "Ashen Labyrinth",
-    "genero": "Estrategia",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2008
-  },
-  {
-    "titulo": "Ashen Legacy",
-    "genero": "Simulacion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2009
-  },
-  {
-    "titulo": "Ashen Odyssey",
-    "genero": "Deportes",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2010
-  },
-  {
-    "titulo": "Ashen Rift",
-    "genero": "Puzzle",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2011
-  },
-  {
-    "titulo": "Ashen Signal",
+    "titulo": "Last Citadel",
     "genero": "Terror",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2012
-  },
-  {
-    "titulo": "Ashen Voyage",
-    "genero": "Plataformas",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2013
-  },
-  {
-    "titulo": "Ashen World",
-    "genero": "Carreras",
     "plataforma": "PC / Xbox Series X|S",
     "ano_lanzamiento": 2014
   },
@@ -186,304 +156,22 @@
     "ano_lanzamiento": 2015
   },
   {
-    "titulo": "Astral Blades",
-    "genero": "Aventura",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2016
-  },
-  {
-    "titulo": "Astral Citadel",
-    "genero": "RPG",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2017
-  },
-  {
-    "titulo": "Astral Crown",
-    "genero": "Estrategia",
+    "titulo": "Golden Legacy",
+    "genero": "Carreras",
     "plataforma": "Nintendo Switch",
     "ano_lanzamiento": 2018
   },
   {
-    "titulo": "Astral Frontier",
-    "genero": "Simulacion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2019
-  },
-  {
-    "titulo": "Astral Garden",
-    "genero": "Deportes",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2020
-  },
-  {
-    "titulo": "Astral Harbor",
-    "genero": "Puzzle",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2021
-  },
-  {
-    "titulo": "Astral Kingdom",
-    "genero": "Terror",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2022
-  },
-  {
-    "titulo": "Astral Labyrinth",
+    "titulo": "Ashen Voyage",
     "genero": "Plataformas",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2023
-  },
-  {
-    "titulo": "Astral Legacy",
-    "genero": "Carreras",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2024
-  },
-  {
-    "titulo": "Astral Odyssey",
-    "genero": "Accion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2025
-  },
-  {
-    "titulo": "Astral Rift",
-    "genero": "Aventura",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2026
-  },
-  {
-    "titulo": "Astral Signal",
-    "genero": "RPG",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1985
-  },
-  {
-    "titulo": "Astral Voyage",
-    "genero": "Estrategia",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1986
-  },
-  {
-    "titulo": "Astral World",
-    "genero": "Simulacion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1987
-  },
-  {
-    "titulo": "Azure Archive",
-    "genero": "Deportes",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1988
-  },
-  {
-    "titulo": "Azure Blades",
-    "genero": "Puzzle",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1989
-  },
-  {
-    "titulo": "Azure Citadel",
-    "genero": "Terror",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1990
-  },
-  {
-    "titulo": "Azure Crown",
-    "genero": "Plataformas",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1991
-  },
-  {
-    "titulo": "Azure Frontier",
-    "genero": "Carreras",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1992
-  },
-  {
-    "titulo": "Azure Garden",
-    "genero": "Accion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1993
-  },
-  {
-    "titulo": "Azure Harbor",
-    "genero": "Aventura",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1994
-  },
-  {
-    "titulo": "Azure Kingdom",
-    "genero": "RPG",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1995
-  },
-  {
-    "titulo": "Azure Labyrinth",
-    "genero": "Estrategia",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1996
-  },
-  {
-    "titulo": "Azure Legacy",
-    "genero": "Simulacion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1997
-  },
-  {
-    "titulo": "Azure Odyssey",
-    "genero": "Deportes",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1998
-  },
-  {
-    "titulo": "Azure Rift",
-    "genero": "Puzzle",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1999
-  },
-  {
-    "titulo": "Azure Signal",
-    "genero": "Terror",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2000
-  },
-  {
-    "titulo": "Azure Voyage",
-    "genero": "Plataformas",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2001
-  },
-  {
-    "titulo": "Azure World",
-    "genero": "Carreras",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2002
-  },
-  {
-    "titulo": "Broken Archive",
-    "genero": "Accion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2003
-  },
-  {
-    "titulo": "Broken Blades",
-    "genero": "Aventura",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2004
-  },
-  {
-    "titulo": "Broken Citadel",
-    "genero": "RPG",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2005
-  },
-  {
-    "titulo": "Broken Crown",
-    "genero": "Estrategia",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2006
-  },
-  {
-    "titulo": "Broken Frontier",
-    "genero": "Simulacion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2007
-  },
-  {
-    "titulo": "Broken Garden",
-    "genero": "Deportes",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2008
-  },
-  {
-    "titulo": "Broken Harbor",
-    "genero": "Puzzle",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2009
-  },
-  {
-    "titulo": "Broken Kingdom",
-    "genero": "Terror",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2010
-  },
-  {
-    "titulo": "Broken Labyrinth",
-    "genero": "Plataformas",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2011
-  },
-  {
-    "titulo": "Broken Legacy",
-    "genero": "Carreras",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2012
-  },
-  {
-    "titulo": "Broken Odyssey",
-    "genero": "Accion",
     "plataforma": "PC / PlayStation 5",
     "ano_lanzamiento": 2013
   },
   {
-    "titulo": "Broken Rift",
-    "genero": "Aventura",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2014
-  },
-  {
-    "titulo": "Broken Signal",
-    "genero": "RPG",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2015
-  },
-  {
-    "titulo": "Broken Voyage",
-    "genero": "Estrategia",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2016
-  },
-  {
-    "titulo": "Broken World",
-    "genero": "Simulacion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2017
-  },
-  {
-    "titulo": "Crimson Archive",
-    "genero": "Deportes",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2018
-  },
-  {
-    "titulo": "Crimson Blades",
-    "genero": "Puzzle",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2019
-  },
-  {
-    "titulo": "Crimson Citadel",
+    "titulo": "Silent Signal",
     "genero": "Terror",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2020
-  },
-  {
-    "titulo": "Crimson Crown",
-    "genero": "Plataformas",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2021
-  },
-  {
-    "titulo": "Crimson Frontier",
-    "genero": "Carreras",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2022
-  },
-  {
-    "titulo": "Crimson Garden",
-    "genero": "Accion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2023
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2000
   },
   {
     "titulo": "Crimson Harbor",
@@ -492,22 +180,220 @@
     "ano_lanzamiento": 2024
   },
   {
-    "titulo": "Crimson Kingdom",
+    "titulo": "Iron Voyage",
+    "genero": "Estrategia",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2010
+  },
+  {
+    "titulo": "Ashen Harbor",
+    "genero": "Aventura",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2006
+  },
+  {
+    "titulo": "Iron Citadel",
+    "genero": "RPG",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1999
+  },
+  {
+    "titulo": "Iron Frontier",
+    "genero": "Simulacion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2001
+  },
+  {
+    "titulo": "Frozen Signal",
+    "genero": "Terror",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2006
+  },
+  {
+    "titulo": "Midnight Rift",
+    "genero": "Puzzle",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2011
+  },
+  {
+    "titulo": "Aether Frontier",
+    "genero": "Simulacion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1989
+  },
+  {
+    "titulo": "Azure Frontier",
+    "genero": "Carreras",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1992
+  },
+  {
+    "titulo": "Midnight Signal",
+    "genero": "Terror",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2012
+  },
+  {
+    "titulo": "Last Legacy",
+    "genero": "Simulacion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2021
+  },
+  {
+    "titulo": "Distant Frontier",
+    "genero": "Simulacion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1995
+  },
+  {
+    "titulo": "Aether Signal",
+    "genero": "RPG",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1997
+  },
+  {
+    "titulo": "Distant Garden",
+    "genero": "Deportes",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1996
+  },
+  {
+    "titulo": "Hidden Garden",
+    "genero": "Accion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1987
+  },
+  {
+    "titulo": "Solar Garden",
+    "genero": "Deportes",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2008
+  },
+  {
+    "titulo": "Crimson Garden",
+    "genero": "Accion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2023
+  },
+  {
+    "titulo": "Iron Labyrinth",
+    "genero": "Plataformas",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2005
+  },
+  {
+    "titulo": "Eternal Citadel",
+    "genero": "Terror",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2008
+  },
+  {
+    "titulo": "Solar Citadel",
+    "genero": "RPG",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2005
+  },
+  {
+    "titulo": "Iron World",
+    "genero": "Simulacion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2011
+  },
+  {
+    "titulo": "Hidden Crown",
+    "genero": "Plataformas",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1985
+  },
+  {
+    "titulo": "Fallen Citadel",
+    "genero": "RPG",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2023
+  },
+  {
+    "titulo": "Crimson Blades",
+    "genero": "Puzzle",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2019
+  },
+  {
+    "titulo": "Wild Kingdom",
     "genero": "RPG",
     "plataforma": "PC / PlayStation 5",
     "ano_lanzamiento": 2025
   },
   {
-    "titulo": "Crimson Labyrinth",
+    "titulo": "Last Harbor",
+    "genero": "Aventura",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2018
+  },
+  {
+    "titulo": "Astral Blades",
+    "genero": "Aventura",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2016
+  },
+  {
+    "titulo": "Silent Odyssey",
+    "genero": "Deportes",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1998
+  },
+  {
+    "titulo": "Frozen Blades",
+    "genero": "Puzzle",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1995
+  },
+  {
+    "titulo": "Last Rift",
+    "genero": "Puzzle",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2023
+  },
+  {
+    "titulo": "Neon Archive",
+    "genero": "Accion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2015
+  },
+  {
+    "titulo": "Hidden Odyssey",
+    "genero": "Deportes",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1992
+  },
+  {
+    "titulo": "Aether Garden",
+    "genero": "Deportes",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1990
+  },
+  {
+    "titulo": "Frozen Kingdom",
+    "genero": "RPG",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2001
+  },
+  {
+    "titulo": "Wild Labyrinth",
     "genero": "Estrategia",
     "plataforma": "PC / Xbox Series X|S",
     "ano_lanzamiento": 2026
   },
   {
-    "titulo": "Crimson Legacy",
-    "genero": "Simulacion",
+    "titulo": "Fallen Garden",
+    "genero": "Deportes",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2026
+  },
+  {
+    "titulo": "Solar Signal",
+    "genero": "RPG",
     "plataforma": "PC",
-    "ano_lanzamiento": 1985
+    "ano_lanzamiento": 2015
   },
   {
     "titulo": "Crimson Odyssey",
@@ -516,28 +402,1174 @@
     "ano_lanzamiento": 1986
   },
   {
-    "titulo": "Crimson Rift",
+    "titulo": "Lost Frontier",
+    "genero": "Simulacion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1989
+  },
+  {
+    "titulo": "Fallen Labyrinth",
+    "genero": "Plataformas",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1987
+  },
+  {
+    "titulo": "Wild Blades",
+    "genero": "Puzzle",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2019
+  },
+  {
+    "titulo": "Crimson Crown",
+    "genero": "Plataformas",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2021
+  },
+  {
+    "titulo": "Solar Harbor",
+    "genero": "Puzzle",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2009
+  },
+  {
+    "titulo": "Distant Legacy",
+    "genero": "Carreras",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2000
+  },
+  {
+    "titulo": "Broken Crown",
+    "genero": "Estrategia",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2006
+  },
+  {
+    "titulo": "Fallen Frontier",
+    "genero": "Simulacion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2025
+  },
+  {
+    "titulo": "Hidden Archive",
+    "genero": "Deportes",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2024
+  },
+  {
+    "titulo": "Eternal Harbor",
+    "genero": "Aventura",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2012
+  },
+  {
+    "titulo": "Midnight Legacy",
+    "genero": "Simulacion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2009
+  },
+  {
+    "titulo": "Fallen Rift",
+    "genero": "Aventura",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1990
+  },
+  {
+    "titulo": "Lost Blades",
+    "genero": "Aventura",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1986
+  },
+  {
+    "titulo": "Last Odyssey",
+    "genero": "Deportes",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2022
+  },
+  {
+    "titulo": "Last World",
+    "genero": "Carreras",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2026
+  },
+  {
+    "titulo": "Golden Harbor",
+    "genero": "Puzzle",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2015
+  },
+  {
+    "titulo": "Broken Labyrinth",
+    "genero": "Plataformas",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2011
+  },
+  {
+    "titulo": "Frozen Harbor",
+    "genero": "Aventura",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2000
+  },
+  {
+    "titulo": "Distant Voyage",
+    "genero": "Estrategia",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2004
+  },
+  {
+    "titulo": "Neon Signal",
+    "genero": "RPG",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1985
+  },
+  {
+    "titulo": "Aether Archive",
+    "genero": "Accion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1985
+  },
+  {
+    "titulo": "Midnight Archive",
+    "genero": "Deportes",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2000
+  },
+  {
+    "titulo": "Astral Odyssey",
+    "genero": "Accion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2025
+  },
+  {
+    "titulo": "Astral Crown",
+    "genero": "Estrategia",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2018
+  },
+  {
+    "titulo": "Ashen Citadel",
+    "genero": "Terror",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2002
+  },
+  {
+    "titulo": "Azure Signal",
+    "genero": "Terror",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2000
+  },
+  {
+    "titulo": "Neon Labyrinth",
+    "genero": "Plataformas",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2023
+  },
+  {
+    "titulo": "Neon Garden",
+    "genero": "Deportes",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2020
+  },
+  {
+    "titulo": "Lost Crown",
+    "genero": "Estrategia",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1988
+  },
+  {
+    "titulo": "Frozen Voyage",
+    "genero": "Plataformas",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2007
+  },
+  {
+    "titulo": "Broken Harbor",
+    "genero": "Puzzle",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2009
+  },
+  {
+    "titulo": "Golden Archive",
+    "genero": "Accion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2009
+  },
+  {
+    "titulo": "Ashen Rift",
+    "genero": "Puzzle",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2011
+  },
+  {
+    "titulo": "Silent Citadel",
+    "genero": "Terror",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1990
+  },
+  {
+    "titulo": "Midnight Frontier",
+    "genero": "Carreras",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2004
+  },
+  {
+    "titulo": "Ashen Crown",
+    "genero": "Plataformas",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2003
+  },
+  {
+    "titulo": "Crimson Legacy",
+    "genero": "Simulacion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1985
+  },
+  {
+    "titulo": "Silent Frontier",
+    "genero": "Carreras",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1992
+  },
+  {
+    "titulo": "Golden Voyage",
+    "genero": "Estrategia",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2022
+  },
+  {
+    "titulo": "Hidden Harbor",
+    "genero": "Aventura",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1988
+  },
+  {
+    "titulo": "Wild Harbor",
+    "genero": "Aventura",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2024
+  },
+  {
+    "titulo": "Neon Rift",
+    "genero": "Aventura",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2026
+  },
+  {
+    "titulo": "Wild Voyage",
+    "genero": "Plataformas",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1989
+  },
+  {
+    "titulo": "Azure Crown",
+    "genero": "Plataformas",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1991
+  },
+  {
+    "titulo": "Distant Crown",
+    "genero": "Estrategia",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1994
+  },
+  {
+    "titulo": "Crimson Frontier",
+    "genero": "Carreras",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2022
+  },
+  {
+    "titulo": "Midnight Odyssey",
+    "genero": "Deportes",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2010
+  },
+  {
+    "titulo": "Broken Odyssey",
+    "genero": "Accion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2013
+  },
+  {
+    "titulo": "Last Crown",
+    "genero": "Plataformas",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2015
+  },
+  {
+    "titulo": "Lost Odyssey",
+    "genero": "Accion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1995
+  },
+  {
+    "titulo": "Aether Harbor",
+    "genero": "Puzzle",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1991
+  },
+  {
+    "titulo": "Silent Blades",
+    "genero": "Puzzle",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1989
+  },
+  {
+    "titulo": "Ashen Signal",
+    "genero": "Terror",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2012
+  },
+  {
+    "titulo": "Broken Archive",
+    "genero": "Accion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2003
+  },
+  {
+    "titulo": "Neon Legacy",
+    "genero": "Carreras",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2024
+  },
+  {
+    "titulo": "Frozen Crown",
+    "genero": "Plataformas",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1997
+  },
+  {
+    "titulo": "Midnight Labyrinth",
+    "genero": "Estrategia",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2008
+  },
+  {
+    "titulo": "Iron Rift",
+    "genero": "Aventura",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2008
+  },
+  {
+    "titulo": "Wild Citadel",
+    "genero": "Terror",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2020
+  },
+  {
+    "titulo": "Aether Citadel",
+    "genero": "RPG",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1987
+  },
+  {
+    "titulo": "Silent Archive",
+    "genero": "Deportes",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1988
+  },
+  {
+    "titulo": "Eternal Legacy",
+    "genero": "Simulacion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2015
+  },
+  {
+    "titulo": "Astral Citadel",
+    "genero": "RPG",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2017
+  },
+  {
+    "titulo": "Iron Harbor",
+    "genero": "Puzzle",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2003
+  },
+  {
+    "titulo": "Frozen World",
+    "genero": "Carreras",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2008
+  },
+  {
+    "titulo": "Distant World",
+    "genero": "Simulacion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2005
+  },
+  {
+    "titulo": "Solar Voyage",
+    "genero": "Estrategia",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2016
+  },
+  {
+    "titulo": "Distant Harbor",
+    "genero": "Puzzle",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1997
+  },
+  {
+    "titulo": "Distant Rift",
+    "genero": "Aventura",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2002
+  },
+  {
+    "titulo": "Lost Labyrinth",
+    "genero": "Plataformas",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1993
+  },
+  {
+    "titulo": "Last Kingdom",
+    "genero": "RPG",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2019
+  },
+  {
+    "titulo": "Hidden Citadel",
+    "genero": "Terror",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2026
+  },
+  {
+    "titulo": "Astral Kingdom",
+    "genero": "Terror",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2022
+  },
+  {
+    "titulo": "Iron Blades",
+    "genero": "Aventura",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1998
+  },
+  {
+    "titulo": "Midnight Voyage",
+    "genero": "Plataformas",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2013
+  },
+  {
+    "titulo": "Neon World",
+    "genero": "Simulacion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1987
+  },
+  {
+    "titulo": "Lost Citadel",
+    "genero": "RPG",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1987
+  },
+  {
+    "titulo": "Astral Signal",
+    "genero": "RPG",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1985
+  },
+  {
+    "titulo": "Fallen Kingdom",
+    "genero": "Terror",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1986
+  },
+  {
+    "titulo": "Neon Blades",
+    "genero": "Aventura",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2016
+  },
+  {
+    "titulo": "Crimson Labyrinth",
+    "genero": "Estrategia",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2026
+  },
+  {
+    "titulo": "Frozen Legacy",
+    "genero": "Simulacion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2003
+  },
+  {
+    "titulo": "Astral Garden",
+    "genero": "Deportes",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2020
+  },
+  {
+    "titulo": "Azure Blades",
+    "genero": "Puzzle",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1989
+  },
+  {
+    "titulo": "Broken Kingdom",
+    "genero": "Terror",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2010
+  },
+  {
+    "titulo": "Astral Harbor",
+    "genero": "Puzzle",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2021
+  },
+  {
+    "titulo": "Lost Archive",
+    "genero": "Accion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1985
+  },
+  {
+    "titulo": "Distant Odyssey",
+    "genero": "Accion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2001
+  },
+  {
+    "titulo": "Iron Archive",
+    "genero": "Accion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1997
+  },
+  {
+    "titulo": "Fallen Blades",
+    "genero": "Aventura",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2022
+  },
+  {
+    "titulo": "Neon Odyssey",
+    "genero": "Accion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2025
+  },
+  {
+    "titulo": "Lost Rift",
+    "genero": "Aventura",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1996
+  },
+  {
+    "titulo": "Ashen Legacy",
+    "genero": "Simulacion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2009
+  },
+  {
+    "titulo": "Azure Rift",
+    "genero": "Puzzle",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1999
+  },
+  {
+    "titulo": "Distant Signal",
+    "genero": "RPG",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2003
+  },
+  {
+    "titulo": "Eternal Odyssey",
+    "genero": "Deportes",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2016
+  },
+  {
+    "titulo": "Broken Citadel",
+    "genero": "RPG",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2005
+  },
+  {
+    "titulo": "Solar Kingdom",
+    "genero": "Terror",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2010
+  },
+  {
+    "titulo": "Midnight Citadel",
+    "genero": "Terror",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2002
+  },
+  {
+    "titulo": "Wild Legacy",
+    "genero": "Simulacion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1985
+  },
+  {
+    "titulo": "Midnight Blades",
+    "genero": "Puzzle",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2001
+  },
+  {
+    "titulo": "Astral Voyage",
+    "genero": "Estrategia",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1986
+  },
+  {
+    "titulo": "Silent Labyrinth",
+    "genero": "Estrategia",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1996
+  },
+  {
+    "titulo": "Eternal Blades",
+    "genero": "Puzzle",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2007
+  },
+  {
+    "titulo": "Ashen Blades",
+    "genero": "Puzzle",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2001
+  },
+  {
+    "titulo": "Eternal Crown",
+    "genero": "Plataformas",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2009
+  },
+  {
+    "titulo": "Wild Rift",
     "genero": "Puzzle",
     "plataforma": "Xbox Series X|S",
     "ano_lanzamiento": 1987
   },
   {
-    "titulo": "Crimson Signal",
-    "genero": "Terror",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1988
+    "titulo": "Iron Garden",
+    "genero": "Deportes",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2002
   },
   {
-    "titulo": "Crimson Voyage",
+    "titulo": "Solar Labyrinth",
+    "genero": "Plataformas",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2011
+  },
+  {
+    "titulo": "Eternal Voyage",
     "genero": "Plataformas",
     "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2019
+  },
+  {
+    "titulo": "Aether Legacy",
+    "genero": "Carreras",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1994
+  },
+  {
+    "titulo": "Wild World",
+    "genero": "Carreras",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1990
+  },
+  {
+    "titulo": "Crimson Kingdom",
+    "genero": "RPG",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2025
+  },
+  {
+    "titulo": "Azure Garden",
+    "genero": "Accion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1993
+  },
+  {
+    "titulo": "Azure Kingdom",
+    "genero": "RPG",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1995
+  },
+  {
+    "titulo": "Iron Kingdom",
+    "genero": "Terror",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2004
+  },
+  {
+    "titulo": "Fallen Odyssey",
+    "genero": "Accion",
+    "plataforma": "PC / PlayStation 5",
     "ano_lanzamiento": 1989
+  },
+  {
+    "titulo": "Frozen Rift",
+    "genero": "Puzzle",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2005
+  },
+  {
+    "titulo": "Azure World",
+    "genero": "Carreras",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2002
+  },
+  {
+    "titulo": "Wild Archive",
+    "genero": "Deportes",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2018
+  },
+  {
+    "titulo": "Golden Blades",
+    "genero": "Aventura",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2010
+  },
+  {
+    "titulo": "Last Voyage",
+    "genero": "Plataformas",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2025
+  },
+  {
+    "titulo": "Frozen Garden",
+    "genero": "Accion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1999
+  },
+  {
+    "titulo": "Aether World",
+    "genero": "Simulacion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1999
+  },
+  {
+    "titulo": "Hidden Kingdom",
+    "genero": "RPG",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1989
+  },
+  {
+    "titulo": "Astral Frontier",
+    "genero": "Simulacion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2019
+  },
+  {
+    "titulo": "Midnight World",
+    "genero": "Carreras",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2014
   },
   {
     "titulo": "Crimson World",
     "genero": "Carreras",
     "plataforma": "PC / Xbox Series X|S",
     "ano_lanzamiento": 1990
+  },
+  {
+    "titulo": "Eternal Labyrinth",
+    "genero": "Estrategia",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2014
+  },
+  {
+    "titulo": "Azure Harbor",
+    "genero": "Aventura",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1994
+  },
+  {
+    "titulo": "Hidden World",
+    "genero": "Carreras",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1996
+  },
+  {
+    "titulo": "Solar Legacy",
+    "genero": "Carreras",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2012
+  },
+  {
+    "titulo": "Hidden Signal",
+    "genero": "Terror",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1994
+  },
+  {
+    "titulo": "Neon Kingdom",
+    "genero": "Terror",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2022
+  },
+  {
+    "titulo": "Frozen Citadel",
+    "genero": "Terror",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1996
+  },
+  {
+    "titulo": "Astral World",
+    "genero": "Simulacion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1987
+  },
+  {
+    "titulo": "Eternal Rift",
+    "genero": "Puzzle",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2017
+  },
+  {
+    "titulo": "Wild Garden",
+    "genero": "Accion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2023
+  },
+  {
+    "titulo": "Lost Kingdom",
+    "genero": "Terror",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1992
+  },
+  {
+    "titulo": "Silent Crown",
+    "genero": "Plataformas",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1991
+  },
+  {
+    "titulo": "Broken Signal",
+    "genero": "RPG",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2015
+  },
+  {
+    "titulo": "Astral Rift",
+    "genero": "Aventura",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2026
+  },
+  {
+    "titulo": "Aether Crown",
+    "genero": "Estrategia",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1988
+  },
+  {
+    "titulo": "Last Blades",
+    "genero": "Puzzle",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2013
+  },
+  {
+    "titulo": "Hidden Voyage",
+    "genero": "Plataformas",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1995
+  },
+  {
+    "titulo": "Eternal Frontier",
+    "genero": "Carreras",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2010
+  },
+  {
+    "titulo": "Midnight Garden",
+    "genero": "Accion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2005
+  },
+  {
+    "titulo": "Azure Voyage",
+    "genero": "Plataformas",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2001
+  },
+  {
+    "titulo": "Hidden Blades",
+    "genero": "Puzzle",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2025
+  },
+  {
+    "titulo": "Midnight Kingdom",
+    "genero": "RPG",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2007
+  },
+  {
+    "titulo": "Midnight Harbor",
+    "genero": "Aventura",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2006
+  },
+  {
+    "titulo": "Frozen Frontier",
+    "genero": "Carreras",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1998
+  },
+  {
+    "titulo": "Aether Kingdom",
+    "genero": "Terror",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1992
+  },
+  {
+    "titulo": "Broken Rift",
+    "genero": "Aventura",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2014
+  },
+  {
+    "titulo": "Iron Legacy",
+    "genero": "Carreras",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2006
+  },
+  {
+    "titulo": "Aether Voyage",
+    "genero": "Estrategia",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1998
+  },
+  {
+    "titulo": "Crimson Rift",
+    "genero": "Puzzle",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1987
+  },
+  {
+    "titulo": "Frozen Odyssey",
+    "genero": "Deportes",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2004
+  },
+  {
+    "titulo": "Distant Labyrinth",
+    "genero": "Plataformas",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1999
+  },
+  {
+    "titulo": "Crimson Citadel",
+    "genero": "Terror",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2020
+  },
+  {
+    "titulo": "Lost Signal",
+    "genero": "RPG",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1997
+  },
+  {
+    "titulo": "Wild Odyssey",
+    "genero": "Deportes",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1986
+  },
+  {
+    "titulo": "Silent Legacy",
+    "genero": "Simulacion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1997
+  },
+  {
+    "titulo": "Fallen Legacy",
+    "genero": "Carreras",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1988
+  },
+  {
+    "titulo": "Solar Crown",
+    "genero": "Estrategia",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2006
+  },
+  {
+    "titulo": "Broken Garden",
+    "genero": "Deportes",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2008
+  },
+  {
+    "titulo": "Fallen Archive",
+    "genero": "Accion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2021
+  },
+  {
+    "titulo": "Silent World",
+    "genero": "Carreras",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2002
+  },
+  {
+    "titulo": "Last Frontier",
+    "genero": "Carreras",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2016
+  },
+  {
+    "titulo": "Aether Labyrinth",
+    "genero": "Plataformas",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1993
+  },
+  {
+    "titulo": "Neon Harbor",
+    "genero": "Puzzle",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2021
+  },
+  {
+    "titulo": "Golden Garden",
+    "genero": "Deportes",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2014
+  },
+  {
+    "titulo": "Silent Voyage",
+    "genero": "Plataformas",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2001
+  },
+  {
+    "titulo": "Silent Garden",
+    "genero": "Accion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1993
+  },
+  {
+    "titulo": "Wild Crown",
+    "genero": "Plataformas",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2021
+  },
+  {
+    "titulo": "Distant Kingdom",
+    "genero": "Terror",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1998
+  },
+  {
+    "titulo": "Iron Odyssey",
+    "genero": "Accion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2007
+  },
+  {
+    "titulo": "Golden Odyssey",
+    "genero": "Accion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2019
+  },
+  {
+    "titulo": "Aether Blades",
+    "genero": "Aventura",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1986
+  },
+  {
+    "titulo": "Last Archive",
+    "genero": "Deportes",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2012
+  },
+  {
+    "titulo": "Silent Rift",
+    "genero": "Puzzle",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1999
+  },
+  {
+    "titulo": "Distant Citadel",
+    "genero": "RPG",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1993
+  },
+  {
+    "titulo": "Golden Rift",
+    "genero": "Aventura",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2020
+  },
+  {
+    "titulo": "Solar Rift",
+    "genero": "Aventura",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2014
+  },
+  {
+    "titulo": "Neon Frontier",
+    "genero": "Simulacion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2019
+  },
+  {
+    "titulo": "Fallen Voyage",
+    "genero": "Estrategia",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1992
+  },
+  {
+    "titulo": "Lost Harbor",
+    "genero": "Puzzle",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1991
+  },
+  {
+    "titulo": "Golden Signal",
+    "genero": "RPG",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2021
+  },
+  {
+    "titulo": "Eternal Garden",
+    "genero": "Accion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2011
+  },
+  {
+    "titulo": "Hidden Labyrinth",
+    "genero": "Estrategia",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1990
+  },
+  {
+    "titulo": "Eternal Signal",
+    "genero": "Terror",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2018
+  },
+  {
+    "titulo": "Broken Frontier",
+    "genero": "Simulacion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2007
+  },
+  {
+    "titulo": "Ashen Labyrinth",
+    "genero": "Estrategia",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2008
+  },
+  {
+    "titulo": "Solar Odyssey",
+    "genero": "Accion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2013
+  },
+  {
+    "titulo": "Golden Labyrinth",
+    "genero": "Plataformas",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2017
   },
   {
     "titulo": "Distant Archive",
@@ -552,1186 +1584,16 @@
     "ano_lanzamiento": 1992
   },
   {
-    "titulo": "Distant Citadel",
-    "genero": "RPG",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1993
-  },
-  {
-    "titulo": "Distant Crown",
-    "genero": "Estrategia",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1994
-  },
-  {
-    "titulo": "Distant Frontier",
-    "genero": "Simulacion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1995
-  },
-  {
-    "titulo": "Distant Garden",
+    "titulo": "Crimson Archive",
     "genero": "Deportes",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1996
-  },
-  {
-    "titulo": "Distant Harbor",
-    "genero": "Puzzle",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1997
-  },
-  {
-    "titulo": "Distant Kingdom",
-    "genero": "Terror",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1998
-  },
-  {
-    "titulo": "Distant Labyrinth",
-    "genero": "Plataformas",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1999
-  },
-  {
-    "titulo": "Distant Legacy",
-    "genero": "Carreras",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2000
-  },
-  {
-    "titulo": "Distant Odyssey",
-    "genero": "Accion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2001
-  },
-  {
-    "titulo": "Distant Rift",
-    "genero": "Aventura",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2002
-  },
-  {
-    "titulo": "Distant Signal",
-    "genero": "RPG",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2003
-  },
-  {
-    "titulo": "Distant Voyage",
-    "genero": "Estrategia",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2004
-  },
-  {
-    "titulo": "Distant World",
-    "genero": "Simulacion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2005
-  },
-  {
-    "titulo": "Eternal Archive",
-    "genero": "Deportes",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2006
-  },
-  {
-    "titulo": "Eternal Blades",
-    "genero": "Puzzle",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2007
-  },
-  {
-    "titulo": "Eternal Citadel",
-    "genero": "Terror",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2008
-  },
-  {
-    "titulo": "Eternal Crown",
-    "genero": "Plataformas",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2009
-  },
-  {
-    "titulo": "Eternal Frontier",
-    "genero": "Carreras",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2010
-  },
-  {
-    "titulo": "Eternal Garden",
-    "genero": "Accion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2011
-  },
-  {
-    "titulo": "Eternal Harbor",
-    "genero": "Aventura",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2012
-  },
-  {
-    "titulo": "Eternal Kingdom",
-    "genero": "RPG",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2013
-  },
-  {
-    "titulo": "Eternal Labyrinth",
-    "genero": "Estrategia",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2014
-  },
-  {
-    "titulo": "Eternal Legacy",
-    "genero": "Simulacion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2015
-  },
-  {
-    "titulo": "Eternal Odyssey",
-    "genero": "Deportes",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2016
-  },
-  {
-    "titulo": "Eternal Rift",
-    "genero": "Puzzle",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2017
-  },
-  {
-    "titulo": "Eternal Signal",
-    "genero": "Terror",
     "plataforma": "Nintendo Switch",
     "ano_lanzamiento": 2018
   },
   {
-    "titulo": "Eternal Voyage",
-    "genero": "Plataformas",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2019
-  },
-  {
-    "titulo": "Eternal World",
-    "genero": "Carreras",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2020
-  },
-  {
-    "titulo": "Fallen Archive",
-    "genero": "Accion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2021
-  },
-  {
-    "titulo": "Fallen Blades",
-    "genero": "Aventura",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2022
-  },
-  {
-    "titulo": "Fallen Citadel",
-    "genero": "RPG",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2023
-  },
-  {
-    "titulo": "Fallen Crown",
-    "genero": "Estrategia",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2024
-  },
-  {
-    "titulo": "Fallen Frontier",
-    "genero": "Simulacion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2025
-  },
-  {
-    "titulo": "Fallen Garden",
-    "genero": "Deportes",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2026
-  },
-  {
-    "titulo": "Fallen Harbor",
-    "genero": "Puzzle",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1985
-  },
-  {
-    "titulo": "Fallen Kingdom",
-    "genero": "Terror",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1986
-  },
-  {
-    "titulo": "Fallen Labyrinth",
-    "genero": "Plataformas",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1987
-  },
-  {
-    "titulo": "Fallen Legacy",
-    "genero": "Carreras",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1988
-  },
-  {
-    "titulo": "Fallen Odyssey",
-    "genero": "Accion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1989
-  },
-  {
-    "titulo": "Fallen Rift",
-    "genero": "Aventura",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1990
-  },
-  {
-    "titulo": "Fallen Signal",
-    "genero": "RPG",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1991
-  },
-  {
-    "titulo": "Fallen Voyage",
-    "genero": "Estrategia",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1992
-  },
-  {
-    "titulo": "Fallen World",
-    "genero": "Simulacion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1993
-  },
-  {
-    "titulo": "Frozen Archive",
-    "genero": "Deportes",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1994
-  },
-  {
-    "titulo": "Frozen Blades",
-    "genero": "Puzzle",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1995
-  },
-  {
-    "titulo": "Frozen Citadel",
-    "genero": "Terror",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1996
-  },
-  {
-    "titulo": "Frozen Crown",
-    "genero": "Plataformas",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1997
-  },
-  {
-    "titulo": "Frozen Frontier",
-    "genero": "Carreras",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1998
-  },
-  {
-    "titulo": "Frozen Garden",
-    "genero": "Accion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1999
-  },
-  {
-    "titulo": "Frozen Harbor",
-    "genero": "Aventura",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2000
-  },
-  {
-    "titulo": "Frozen Kingdom",
-    "genero": "RPG",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2001
-  },
-  {
-    "titulo": "Frozen Labyrinth",
-    "genero": "Estrategia",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2002
-  },
-  {
-    "titulo": "Frozen Legacy",
-    "genero": "Simulacion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2003
-  },
-  {
-    "titulo": "Frozen Odyssey",
-    "genero": "Deportes",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2004
-  },
-  {
-    "titulo": "Frozen Rift",
-    "genero": "Puzzle",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2005
-  },
-  {
-    "titulo": "Frozen Signal",
-    "genero": "Terror",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2006
-  },
-  {
-    "titulo": "Frozen Voyage",
-    "genero": "Plataformas",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2007
-  },
-  {
-    "titulo": "Frozen World",
-    "genero": "Carreras",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2008
-  },
-  {
-    "titulo": "Golden Archive",
-    "genero": "Accion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2009
-  },
-  {
-    "titulo": "Golden Blades",
-    "genero": "Aventura",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2010
-  },
-  {
-    "titulo": "Golden Citadel",
-    "genero": "RPG",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2011
-  },
-  {
-    "titulo": "Golden Crown",
-    "genero": "Estrategia",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2012
-  },
-  {
-    "titulo": "Golden Frontier",
-    "genero": "Simulacion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2013
-  },
-  {
-    "titulo": "Golden Garden",
-    "genero": "Deportes",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2014
-  },
-  {
-    "titulo": "Golden Harbor",
-    "genero": "Puzzle",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2015
-  },
-  {
-    "titulo": "Golden Kingdom",
-    "genero": "Terror",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2016
-  },
-  {
-    "titulo": "Golden Labyrinth",
-    "genero": "Plataformas",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2017
-  },
-  {
-    "titulo": "Golden Legacy",
-    "genero": "Carreras",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2018
-  },
-  {
-    "titulo": "Golden Odyssey",
-    "genero": "Accion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2019
-  },
-  {
-    "titulo": "Golden Rift",
-    "genero": "Aventura",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2020
-  },
-  {
-    "titulo": "Golden Signal",
-    "genero": "RPG",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2021
-  },
-  {
-    "titulo": "Golden Voyage",
-    "genero": "Estrategia",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2022
-  },
-  {
-    "titulo": "Golden World",
-    "genero": "Simulacion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2023
-  },
-  {
-    "titulo": "Hidden Archive",
-    "genero": "Deportes",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2024
-  },
-  {
-    "titulo": "Hidden Blades",
-    "genero": "Puzzle",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2025
-  },
-  {
-    "titulo": "Hidden Citadel",
-    "genero": "Terror",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2026
-  },
-  {
-    "titulo": "Hidden Crown",
-    "genero": "Plataformas",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1985
-  },
-  {
-    "titulo": "Hidden Frontier",
-    "genero": "Carreras",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1986
-  },
-  {
-    "titulo": "Hidden Garden",
-    "genero": "Accion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1987
-  },
-  {
-    "titulo": "Hidden Harbor",
-    "genero": "Aventura",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1988
-  },
-  {
-    "titulo": "Hidden Kingdom",
-    "genero": "RPG",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1989
-  },
-  {
-    "titulo": "Hidden Labyrinth",
-    "genero": "Estrategia",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1990
-  },
-  {
-    "titulo": "Hidden Legacy",
-    "genero": "Simulacion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1991
-  },
-  {
-    "titulo": "Hidden Odyssey",
-    "genero": "Deportes",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1992
-  },
-  {
-    "titulo": "Hidden Rift",
-    "genero": "Puzzle",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1993
-  },
-  {
-    "titulo": "Hidden Signal",
-    "genero": "Terror",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1994
-  },
-  {
-    "titulo": "Hidden Voyage",
-    "genero": "Plataformas",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1995
-  },
-  {
-    "titulo": "Hidden World",
-    "genero": "Carreras",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1996
-  },
-  {
-    "titulo": "Iron Archive",
-    "genero": "Accion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1997
-  },
-  {
-    "titulo": "Iron Blades",
-    "genero": "Aventura",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1998
-  },
-  {
-    "titulo": "Iron Citadel",
-    "genero": "RPG",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1999
-  },
-  {
-    "titulo": "Iron Crown",
-    "genero": "Estrategia",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2000
-  },
-  {
-    "titulo": "Iron Frontier",
-    "genero": "Simulacion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2001
-  },
-  {
-    "titulo": "Iron Garden",
-    "genero": "Deportes",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2002
-  },
-  {
-    "titulo": "Iron Harbor",
-    "genero": "Puzzle",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2003
-  },
-  {
-    "titulo": "Iron Kingdom",
-    "genero": "Terror",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2004
-  },
-  {
-    "titulo": "Iron Labyrinth",
-    "genero": "Plataformas",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2005
-  },
-  {
-    "titulo": "Iron Legacy",
-    "genero": "Carreras",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2006
-  },
-  {
-    "titulo": "Iron Odyssey",
-    "genero": "Accion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2007
-  },
-  {
-    "titulo": "Iron Rift",
-    "genero": "Aventura",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2008
-  },
-  {
-    "titulo": "Iron Signal",
-    "genero": "RPG",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2009
-  },
-  {
-    "titulo": "Iron Voyage",
-    "genero": "Estrategia",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2010
-  },
-  {
-    "titulo": "Iron World",
-    "genero": "Simulacion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2011
-  },
-  {
-    "titulo": "Last Archive",
-    "genero": "Deportes",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2012
-  },
-  {
-    "titulo": "Last Blades",
-    "genero": "Puzzle",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2013
-  },
-  {
-    "titulo": "Last Citadel",
-    "genero": "Terror",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2014
-  },
-  {
-    "titulo": "Last Crown",
-    "genero": "Plataformas",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2015
-  },
-  {
-    "titulo": "Last Frontier",
-    "genero": "Carreras",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2016
-  },
-  {
-    "titulo": "Last Garden",
-    "genero": "Accion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2017
-  },
-  {
-    "titulo": "Last Harbor",
-    "genero": "Aventura",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2018
-  },
-  {
-    "titulo": "Last Kingdom",
-    "genero": "RPG",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2019
-  },
-  {
-    "titulo": "Last Labyrinth",
-    "genero": "Estrategia",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2020
-  },
-  {
-    "titulo": "Last Legacy",
-    "genero": "Simulacion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2021
-  },
-  {
-    "titulo": "Last Odyssey",
-    "genero": "Deportes",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2022
-  },
-  {
-    "titulo": "Last Rift",
-    "genero": "Puzzle",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2023
-  },
-  {
-    "titulo": "Last Signal",
-    "genero": "Terror",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2024
-  },
-  {
-    "titulo": "Last Voyage",
-    "genero": "Plataformas",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2025
-  },
-  {
-    "titulo": "Last World",
-    "genero": "Carreras",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2026
-  },
-  {
-    "titulo": "Lost Archive",
-    "genero": "Accion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1985
-  },
-  {
-    "titulo": "Lost Blades",
-    "genero": "Aventura",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1986
-  },
-  {
-    "titulo": "Lost Citadel",
-    "genero": "RPG",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1987
-  },
-  {
-    "titulo": "Lost Crown",
-    "genero": "Estrategia",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1988
-  },
-  {
-    "titulo": "Lost Frontier",
-    "genero": "Simulacion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1989
-  },
-  {
-    "titulo": "Lost Garden",
-    "genero": "Deportes",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1990
-  },
-  {
-    "titulo": "Lost Harbor",
-    "genero": "Puzzle",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1991
-  },
-  {
-    "titulo": "Lost Kingdom",
-    "genero": "Terror",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1992
-  },
-  {
-    "titulo": "Lost Labyrinth",
-    "genero": "Plataformas",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1993
-  },
-  {
-    "titulo": "Lost Legacy",
-    "genero": "Carreras",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1994
-  },
-  {
-    "titulo": "Lost Odyssey",
-    "genero": "Accion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1995
-  },
-  {
-    "titulo": "Lost Rift",
-    "genero": "Aventura",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1996
-  },
-  {
-    "titulo": "Lost Signal",
-    "genero": "RPG",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1997
-  },
-  {
-    "titulo": "Lost Voyage",
-    "genero": "Estrategia",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1998
-  },
-  {
-    "titulo": "Lost World",
-    "genero": "Simulacion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1999
-  },
-  {
-    "titulo": "Midnight Archive",
-    "genero": "Deportes",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2000
-  },
-  {
-    "titulo": "Midnight Blades",
-    "genero": "Puzzle",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2001
-  },
-  {
-    "titulo": "Midnight Citadel",
-    "genero": "Terror",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2002
-  },
-  {
-    "titulo": "Midnight Crown",
-    "genero": "Plataformas",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2003
-  },
-  {
-    "titulo": "Midnight Frontier",
-    "genero": "Carreras",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2004
-  },
-  {
-    "titulo": "Midnight Garden",
-    "genero": "Accion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2005
-  },
-  {
-    "titulo": "Midnight Harbor",
-    "genero": "Aventura",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2006
-  },
-  {
-    "titulo": "Midnight Kingdom",
-    "genero": "RPG",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2007
-  },
-  {
-    "titulo": "Midnight Labyrinth",
-    "genero": "Estrategia",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2008
-  },
-  {
-    "titulo": "Midnight Legacy",
-    "genero": "Simulacion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2009
-  },
-  {
-    "titulo": "Midnight Odyssey",
-    "genero": "Deportes",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2010
-  },
-  {
-    "titulo": "Midnight Rift",
-    "genero": "Puzzle",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2011
-  },
-  {
-    "titulo": "Midnight Signal",
-    "genero": "Terror",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2012
-  },
-  {
-    "titulo": "Midnight Voyage",
-    "genero": "Plataformas",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2013
-  },
-  {
-    "titulo": "Midnight World",
-    "genero": "Carreras",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2014
-  },
-  {
-    "titulo": "Neon Archive",
-    "genero": "Accion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2015
-  },
-  {
-    "titulo": "Neon Blades",
-    "genero": "Aventura",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2016
-  },
-  {
-    "titulo": "Neon Citadel",
-    "genero": "RPG",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2017
-  },
-  {
-    "titulo": "Neon Crown",
-    "genero": "Estrategia",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2018
-  },
-  {
-    "titulo": "Neon Frontier",
-    "genero": "Simulacion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2019
-  },
-  {
-    "titulo": "Neon Garden",
-    "genero": "Deportes",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2020
-  },
-  {
-    "titulo": "Neon Harbor",
-    "genero": "Puzzle",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2021
-  },
-  {
-    "titulo": "Neon Kingdom",
-    "genero": "Terror",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2022
-  },
-  {
-    "titulo": "Neon Labyrinth",
+    "titulo": "Astral Labyrinth",
     "genero": "Plataformas",
     "plataforma": "Xbox Series X|S",
     "ano_lanzamiento": 2023
-  },
-  {
-    "titulo": "Neon Legacy",
-    "genero": "Carreras",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2024
-  },
-  {
-    "titulo": "Neon Odyssey",
-    "genero": "Accion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2025
-  },
-  {
-    "titulo": "Neon Rift",
-    "genero": "Aventura",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2026
-  },
-  {
-    "titulo": "Neon Signal",
-    "genero": "RPG",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1985
-  },
-  {
-    "titulo": "Neon Voyage",
-    "genero": "Estrategia",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1986
-  },
-  {
-    "titulo": "Neon World",
-    "genero": "Simulacion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1987
-  },
-  {
-    "titulo": "Silent Archive",
-    "genero": "Deportes",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1988
-  },
-  {
-    "titulo": "Silent Blades",
-    "genero": "Puzzle",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1989
-  },
-  {
-    "titulo": "Silent Citadel",
-    "genero": "Terror",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1990
-  },
-  {
-    "titulo": "Silent Crown",
-    "genero": "Plataformas",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1991
-  },
-  {
-    "titulo": "Silent Frontier",
-    "genero": "Carreras",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1992
-  },
-  {
-    "titulo": "Silent Garden",
-    "genero": "Accion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1993
-  },
-  {
-    "titulo": "Silent Harbor",
-    "genero": "Aventura",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 1994
-  },
-  {
-    "titulo": "Silent Kingdom",
-    "genero": "RPG",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 1995
-  },
-  {
-    "titulo": "Silent Labyrinth",
-    "genero": "Estrategia",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1996
-  },
-  {
-    "titulo": "Silent Legacy",
-    "genero": "Simulacion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 1997
-  },
-  {
-    "titulo": "Silent Odyssey",
-    "genero": "Deportes",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 1998
-  },
-  {
-    "titulo": "Silent Rift",
-    "genero": "Puzzle",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1999
-  },
-  {
-    "titulo": "Silent Signal",
-    "genero": "Terror",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2000
-  },
-  {
-    "titulo": "Silent Voyage",
-    "genero": "Plataformas",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2001
-  },
-  {
-    "titulo": "Silent World",
-    "genero": "Carreras",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2002
-  },
-  {
-    "titulo": "Solar Archive",
-    "genero": "Accion",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2003
-  },
-  {
-    "titulo": "Solar Blades",
-    "genero": "Aventura",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2004
-  },
-  {
-    "titulo": "Solar Citadel",
-    "genero": "RPG",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2005
-  },
-  {
-    "titulo": "Solar Crown",
-    "genero": "Estrategia",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2006
-  },
-  {
-    "titulo": "Solar Frontier",
-    "genero": "Simulacion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2007
-  },
-  {
-    "titulo": "Solar Garden",
-    "genero": "Deportes",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2008
-  },
-  {
-    "titulo": "Solar Harbor",
-    "genero": "Puzzle",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2009
-  },
-  {
-    "titulo": "Solar Kingdom",
-    "genero": "Terror",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2010
-  },
-  {
-    "titulo": "Solar Labyrinth",
-    "genero": "Plataformas",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2011
-  },
-  {
-    "titulo": "Solar Legacy",
-    "genero": "Carreras",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2012
-  },
-  {
-    "titulo": "Solar Odyssey",
-    "genero": "Accion",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2013
-  },
-  {
-    "titulo": "Solar Rift",
-    "genero": "Aventura",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2014
-  },
-  {
-    "titulo": "Solar Signal",
-    "genero": "RPG",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2015
-  },
-  {
-    "titulo": "Solar Voyage",
-    "genero": "Estrategia",
-    "plataforma": "PlayStation 5",
-    "ano_lanzamiento": 2016
-  },
-  {
-    "titulo": "Solar World",
-    "genero": "Simulacion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2017
-  },
-  {
-    "titulo": "Wild Archive",
-    "genero": "Deportes",
-    "plataforma": "Nintendo Switch",
-    "ano_lanzamiento": 2018
-  },
-  {
-    "titulo": "Wild Blades",
-    "genero": "Puzzle",
-    "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2019
-  },
-  {
-    "titulo": "Wild Citadel",
-    "genero": "Terror",
-    "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2020
-  },
-  {
-    "titulo": "Wild Crown",
-    "genero": "Plataformas",
-    "plataforma": "PC",
-    "ano_lanzamiento": 2021
   },
   {
     "titulo": "Wild Frontier",
@@ -1740,46 +1602,160 @@
     "ano_lanzamiento": 2022
   },
   {
-    "titulo": "Wild Garden",
-    "genero": "Accion",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 2023
+    "titulo": "Lost Voyage",
+    "genero": "Estrategia",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 1998
   },
   {
-    "titulo": "Wild Harbor",
-    "genero": "Aventura",
+    "titulo": "Eternal World",
+    "genero": "Carreras",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2020
+  },
+  {
+    "titulo": "Iron Crown",
+    "genero": "Estrategia",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2000
+  },
+  {
+    "titulo": "Fallen Crown",
+    "genero": "Estrategia",
     "plataforma": "Nintendo Switch",
     "ano_lanzamiento": 2024
   },
   {
-    "titulo": "Wild Kingdom",
+    "titulo": "Azure Archive",
+    "genero": "Deportes",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1988
+  },
+  {
+    "titulo": "Aether Odyssey",
+    "genero": "Accion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1995
+  },
+  {
+    "titulo": "Last Signal",
+    "genero": "Terror",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2024
+  },
+  {
+    "titulo": "Eternal Kingdom",
     "genero": "RPG",
     "plataforma": "PC / PlayStation 5",
-    "ano_lanzamiento": 2025
+    "ano_lanzamiento": 2013
   },
   {
-    "titulo": "Wild Labyrinth",
+    "titulo": "Golden Frontier",
+    "genero": "Simulacion",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 2013
+  },
+  {
+    "titulo": "Silent Kingdom",
+    "genero": "RPG",
+    "plataforma": "PC / PlayStation 5",
+    "ano_lanzamiento": 1995
+  },
+  {
+    "titulo": "Crimson Signal",
+    "genero": "Terror",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 1988
+  },
+  {
+    "titulo": "Azure Labyrinth",
     "genero": "Estrategia",
     "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 2026
+    "ano_lanzamiento": 1996
   },
   {
-    "titulo": "Wild Legacy",
-    "genero": "Simulacion",
+    "titulo": "Solar Archive",
+    "genero": "Accion",
+    "plataforma": "PC",
+    "ano_lanzamiento": 2003
+  },
+  {
+    "titulo": "Lost Garden",
+    "genero": "Deportes",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1990
+  },
+  {
+    "titulo": "Solar Blades",
+    "genero": "Aventura",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2004
+  },
+  {
+    "titulo": "Hidden Rift",
+    "genero": "Puzzle",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1993
+  },
+  {
+    "titulo": "Ashen Odyssey",
+    "genero": "Deportes",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2010
+  },
+  {
+    "titulo": "Fallen Harbor",
+    "genero": "Puzzle",
     "plataforma": "PC",
     "ano_lanzamiento": 1985
   },
   {
-    "titulo": "Wild Odyssey",
+    "titulo": "Broken Voyage",
+    "genero": "Estrategia",
+    "plataforma": "PlayStation 5",
+    "ano_lanzamiento": 2016
+  },
+  {
+    "titulo": "Last Labyrinth",
+    "genero": "Estrategia",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 2020
+  },
+  {
+    "titulo": "Fallen Signal",
+    "genero": "RPG",
+    "plataforma": "PC",
+    "ano_lanzamiento": 1991
+  },
+  {
+    "titulo": "Ashen Archive",
     "genero": "Deportes",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2000
+  },
+  {
+    "titulo": "Fallen World",
+    "genero": "Simulacion",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 1993
+  },
+  {
+    "titulo": "Neon Voyage",
+    "genero": "Estrategia",
     "plataforma": "PlayStation 5",
     "ano_lanzamiento": 1986
   },
   {
-    "titulo": "Wild Rift",
-    "genero": "Puzzle",
-    "plataforma": "Xbox Series X|S",
-    "ano_lanzamiento": 1987
+    "titulo": "Neon Crown",
+    "genero": "Estrategia",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2018
+  },
+  {
+    "titulo": "Broken Legacy",
+    "genero": "Carreras",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2012
   },
   {
     "titulo": "Wild Signal",
@@ -1788,15 +1764,39 @@
     "ano_lanzamiento": 1988
   },
   {
-    "titulo": "Wild Voyage",
+    "titulo": "Azure Citadel",
+    "genero": "Terror",
+    "plataforma": "PC / Xbox Series X|S",
+    "ano_lanzamiento": 1990
+  },
+  {
+    "titulo": "Crimson Voyage",
     "genero": "Plataformas",
     "plataforma": "PC / PlayStation 5",
     "ano_lanzamiento": 1989
   },
   {
-    "titulo": "Wild World",
+    "titulo": "Neon Citadel",
+    "genero": "RPG",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2017
+  },
+  {
+    "titulo": "Ashen World",
     "genero": "Carreras",
     "plataforma": "PC / Xbox Series X|S",
-    "ano_lanzamiento": 1990
+    "ano_lanzamiento": 2014
+  },
+  {
+    "titulo": "Golden Citadel",
+    "genero": "RPG",
+    "plataforma": "Xbox Series X|S",
+    "ano_lanzamiento": 2011
+  },
+  {
+    "titulo": "Astral Legacy",
+    "genero": "Carreras",
+    "plataforma": "Nintendo Switch",
+    "ano_lanzamiento": 2024
   }
 ]
