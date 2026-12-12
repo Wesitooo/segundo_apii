@@ -2,7 +2,7 @@ import json
 import unicodedata
 from pathlib import Path
 
-from flask import Flask, jsonify, request
+from flask import Flask, Response, request
 
 app = Flask(__name__)
 BASE_DIR = Path(__file__).resolve().parent
@@ -20,6 +20,11 @@ def normalizar(texto):
         caracter for caracter in texto
         if not unicodedata.combining(caracter)
     ).casefold()
+
+
+def respuesta_json(datos, estado=200):
+    contenido = json.dumps(datos, ensure_ascii=False, indent=2)
+    return Response(contenido, status=estado, mimetype="application/json")
 
 
 @app.route("/", methods=["GET"])
@@ -84,7 +89,10 @@ def obtener_juegos():
         ano_desde = int(ano_desde) if ano_desde else None
         ano_hasta = int(ano_hasta) if ano_hasta else None
     except ValueError:
-        return jsonify({"error": "Los filtros de año deben ser números enteros"}), 400
+        return respuesta_json(
+            {"error": "Los filtros de año deben ser números enteros"},
+            400,
+        )
 
     resultado = []
     for juego in juegos:
@@ -109,26 +117,28 @@ def obtener_juegos():
 
         resultado.append(juego)
 
-    return jsonify(resultado)
+    return respuesta_json(resultado)
 
 
 @app.route("/juegos/filtros", methods=["GET"])
 def obtener_filtros():
     juegos = cargar_juegos()
-    return jsonify({
-        "generos": sorted({juego["genero"] for juego in juegos}),
-        "plataformas": sorted({juego["plataforma"] for juego in juegos}),
-        "anos": sorted({juego["ano_lanzamiento"] for juego in juegos}),
-        "parametros": [
-            "q",
-            "titulo",
-            "genero",
-            "plataforma",
-            "ano",
-            "ano_desde",
-            "ano_hasta",
-        ],
-    })
+    return respuesta_json(
+        {
+            "generos": sorted({juego["genero"] for juego in juegos}),
+            "plataformas": sorted({juego["plataforma"] for juego in juegos}),
+            "anos": sorted({juego["ano_lanzamiento"] for juego in juegos}),
+            "parametros": [
+                "q",
+                "titulo",
+                "genero",
+                "plataforma",
+                "ano",
+                "ano_desde",
+                "ano_hasta",
+            ],
+        }
+    )
 
 
 if __name__ == "__main__":
